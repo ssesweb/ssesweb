@@ -50,7 +50,7 @@
 
 - **免登录智能隧道（Zero-Login Smart Tunneling）**：零中心服务器，通过脱敏临时密钥将云端 Gemini、ChatGPT 及远程 MCP 客户端直连本机。
 - **67+ 引擎统一编排**：覆盖 Antigravity、Codex、Claude Code、DeepSeek Harness、OpenCode、ZCode、Cursor 及 50+ ACP CLI，支持统一发现、跨会话派发（`agent_dispatch` / `agent_result`）与额度可视化。
-- **五断点远程工作台（Remote Workbench）**：适配手机、平板与桌面的 Web 驾驶舱，内置毫秒级会话检索、文件预览/编辑、Range 媒体流播放与交互式终端。
+- **多设备远程工作台（Remote Workbench）**：适配手机、平板与桌面的 Web 驾驶舱，内置毫秒级会话检索、文件预览/编辑、Range 媒体流播放与交互式终端。
 - **原生系统原语**：基于 Windows Everything IPC / macOS Spotlight 的毫秒级本地检索、免 SSH 的 `expose_port` 端口映射，以及非侵入式后台桌面 UI 操控（Cua）。
 
 <br />
